@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Create a New Quiz</h1>
+
+    <div id="quiz-form">
+      <label>Quiz Title:</label>
+      <input type="text" id="quiz-title" placeholder="Enter quiz title">
+
+      <h3>Add Question</h3>
+      <input type="text" id="question" placeholder="Enter question">
+
+      <input type="text" id="opt1" placeholder="Option 1">
+      <input type="text" id="opt2" placeholder="Option 2">
+      <input type="text" id="opt3" placeholder="Option 3">
+      <input type="text" id="opt4" placeholder="Option 4">
+
+      <label>Correct Option (1-4):</label>
+      <input type="number" id="correct" min="1" max="4">
+
+      <button class="btn" onclick="addQuestion()">Add Question</button>
+
+      <h3>Questions Added:</h3>
+      <ul id="question-list"></ul>
+
+      <button class="btn" onclick="saveQuiz()">Save Quiz</button>
+    </div>
+
+    <a href="index.html" class="back">⬅ Back</a>
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>

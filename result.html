@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Results</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Quiz Completed!</h1>
+
+    <h2 id="score-text"></h2>
+
+    <h3>Correct Answers:</h3>
+    <ul id="correct-answers"></ul>
+
+    <a href="index.html" class="btn">Go Home</a>
+    <a href="list.html" class="btn">Take Another Quiz</a>
+  </div>
+
+  <script>
+    const score = localStorage.getItem("score");
+    const correctList = JSON.parse(localStorage.getItem("correctAnswers"));
+
+    document.getElementById("score-text").innerText = `Your Score: ${score}`;
+
+    const ul = document.getElementById("correct-answers");
+    correctList.forEach((c, i) => {
+      const li = document.createElement("li");
+      li.textContent = `Q${i+1}: ${c}`;
+      ul.appendChild(li);
+    });
+  </script>
+</body>
+</html>

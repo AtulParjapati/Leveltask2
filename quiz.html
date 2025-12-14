@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Take Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="quiz-container">
+    <h1 id="quiz-title">Quiz</h1>
+
+    <div id="question-box">
+      <h2 id="question-text"></h2>
+
+      <div class="options">
+        <button class="option-btn" onclick="chooseOption(1)" id="opt1"></button>
+        <button class="option-btn" onclick="chooseOption(2)" id="opt2"></button>
+        <button class="option-btn" onclick="chooseOption(3)" id="opt3"></button>
+        <button class="option-btn" onclick="chooseOption(4)" id="opt4"></button>
+      </div>
+
+      <button id="next-btn" class="btn" onclick="nextQuestion()">Next</button>
+    </div>
+
+    <a href="list.html" class="back">⬅ Back</a>
+  </div>
+
+  <script src="take.js"></script>
+</body>
+</html>
